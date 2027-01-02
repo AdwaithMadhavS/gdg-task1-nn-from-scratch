@@ -1,2 +1,2 @@
-# gdg-task1-nn-from-scratch
+# gdg-task1
 hi guys whatsup
